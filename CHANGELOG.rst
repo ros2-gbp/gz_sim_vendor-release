@@ -2,6 +2,11 @@
 Changelog for package gz_sim_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.0.14 (2026-12-06)
+-------------------
+* Bump version to 8.16.0 (`#45 <https://github.com/gazebo-release/gz_sim_vendor/issues/45>`_)
+* Contributors: Addisu Z. Taddese
+
 0.0.13 (2026-09-03)
 -------------------
 * Enable Python bindings (`#39 <https://github.com/gazebo-release/gz_sim_vendor/issues/39>`_)
